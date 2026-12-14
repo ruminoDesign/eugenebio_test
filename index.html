@@ -95,7 +95,8 @@ html { scroll-behavior: smooth; }
 
 .tiles { max-width: 1440px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2.2vw, 32px); }
 .tile { border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; }
-.tile-art { container-type: inline-size; }
+.tile-art { line-height: 0; }
+.tile-img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; }
 .tile-text { padding: clamp(40px, 5vw, 72px); display: flex; flex-direction: column; align-items: flex-start; gap: 18px; flex: 1; }
 .tile-dark .tile-text { background: var(--dark); color: #fff; }
 .tile-light .tile-text { background: var(--tint); color: var(--dark); }
@@ -251,74 +252,7 @@ html { scroll-behavior: smooth; }
     <div class="tiles">
       <article class="tile tile-dark reveal">
         <div class="tile-art">
-          <div role="img" aria-label="유진바이오 글로벌 협력사 국가 모자이크: 이탈리아, 영국, 스페인, 독일, 미국, 캐나다, 한국" style="width: 100%; aspect-ratio: 1 / 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); font-family: 'Noto Sans KR', sans-serif; font-weight: 700; letter-spacing: -0.02em; overflow: hidden">
-
-  <!-- ITALY · Vetagro (largest partner) -->
-  <div style="grid-column: 1 / 3; grid-row: 1 / 3; background: #2F6A45; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 72.222cqw; height: 72.222cqw; right: -36.111cqw; top: -36.111cqw; border-radius: 50%; background: #3A7D53"></div>
-    <div style="position: absolute; width: 41.667cqw; height: 41.667cqw; right: -20.833cqw; top: -20.833cqw; border-radius: 50%; background: #2F6A45"></div>
-    <div style="position: absolute; width: 8.889cqw; height: 8.889cqw; left: 5.000cqw; top: 5.556cqw; border-radius: 50%; background: #4F9466"></div>
-    <span style="position: absolute; left: 4.444cqw; bottom: 3.611cqw; font-size: 10.556cqw; line-height: 1; color: #ffffff">italy</span>
-  </div>
-
-  <!-- UK · AB Vista -->
-  <div style="grid-column: 3 / 5; grid-row: 1 / 2; background: #3E6AA3; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 25.000cqw; height: 25.000cqw; right: -12.500cqw; top: 0; border-radius: 50%; background: #5A86BD"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; right: 6.250cqw; top: 0; border-radius: 0 0 12.500cqw 12.500cqw; background: #335B8E"></div>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff">uk</span>
-  </div>
-
-  <!-- SPAIN · htba -->
-  <div style="grid-column: 3 / 4; grid-row: 2 / 3; background: #E2505F; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 15.556cqw; height: 15.556cqw; left: 4.722cqw; top: 2.500cqw; border-radius: 50%; border: 1.944cqw solid #EE7D88; box-sizing: border-box"></div>
-    <span style="position: absolute; left: 2.778cqw; bottom: 2.222cqw; font-size: 4.167cqw; line-height: 1; color: #ffffff">spain</span>
-  </div>
-
-  <!-- GERMANY · Dr. Eckel -->
-  <div style="grid-column: 4 / 5; grid-row: 2 / 4; background: #2E8577; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 25.000cqw; height: 25.000cqw; left: 0; top: -12.500cqw; border-radius: 50%; background: #3F9C8C"></div>
-    <div style="position: absolute; width: 25.000cqw; height: 12.500cqw; left: 0; top: 12.500cqw; border-radius: 12.500cqw 12.500cqw 0 0; background: #26705F"></div>
-    <span style="position: absolute; left: 2.500cqw; bottom: 2.500cqw; font-size: 3.750cqw; line-height: 1; color: #ffffff">germany</span>
-  </div>
-
-  <!-- ITALY · Glyco -->
-  <div style="grid-column: 1 / 2; grid-row: 3 / 4; background: #8DB33A; position: relative; overflow: hidden; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); padding: 3.056cqw; gap: 1.944cqw; box-sizing: border-box">
-    <span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span>
-    <span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span>
-    <span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span>
-    <span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span><span style="border-radius: 50%; background: #A9C964"></span><span style="border-radius: 50%; background: #6F9327"></span>
-  </div>
-
-  <!-- KOREA · eugene bio (hub) -->
-  <div style="grid-column: 2 / 3; grid-row: 3 / 4; background: #33414A; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 9.722cqw; height: 9.722cqw; left: 7.639cqw; top: 3.056cqw; border-radius: 50%; border: 1.389cqw solid #6EB92C; box-sizing: border-box"></div>
-    <div style="position: absolute; width: 3.611cqw; height: 3.611cqw; left: 16.111cqw; top: 11.667cqw; border-radius: 50%; background: #6EB92C"></div>
-    <span style="position: absolute; left: 2.778cqw; bottom: 2.222cqw; font-size: 4.167cqw; line-height: 1; color: #ffffff">korea</span>
-  </div>
-
-  <!-- SPAIN · SeaQ -->
-  <div style="grid-column: 3 / 4; grid-row: 3 / 4; background: #3A8FD6; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 0; bottom: -6.250cqw; border-radius: 50%; background: #66AAE2"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 12.500cqw; bottom: -6.250cqw; border-radius: 50%; background: #66AAE2"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: -6.250cqw; bottom: 0; border-radius: 50%; background: #2F7BBD"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 6.250cqw; bottom: 0; border-radius: 50%; background: #2F7BBD"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 18.750cqw; bottom: 0; border-radius: 50%; background: #2F7BBD"></div>
-  </div>
-
-  <!-- USA · TBG -->
-  <div style="grid-column: 1 / 3; grid-row: 4 / 5; background: #C9A56A; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 27.778cqw; height: 27.778cqw; right: 5.556cqw; bottom: -13.889cqw; border-radius: 50%; background: #B38D50"></div>
-    <div style="position: absolute; width: 38.889cqw; height: 1.389cqw; right: 0; bottom: 12.778cqw; background: #5C4636"></div>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #33414A">usa</span>
-  </div>
-
-  <!-- CANADA · Jefo -->
-  <div style="grid-column: 3 / 5; grid-row: 4 / 5; background: #262425; position: relative; overflow: hidden">
-    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, transparent 50%, #3A3738 50%)"></div>
-    <div style="position: absolute; width: 7.500cqw; height: 7.500cqw; right: 4.722cqw; top: 3.889cqw; border-radius: 50%; background: #8E5A62"></div>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff">canada</span>
-  </div>
-</div>
+          <img class="tile-img" src="partner_mosaic.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ruminoDesign/eugenebio_test/main/partner_mosaic.png'" width="1600" height="1600" loading="lazy" alt="유진바이오 글로벌 협력사 국가: 이탈리아, 캐나다, 영국, 독일, 스페인, 미국">
         </div>
         <div class="tile-text">
           <span class="tile-kicker">GLOBAL PARTNERSHIP</span>
@@ -332,53 +266,7 @@ html { scroll-behavior: smooth; }
 
       <article class="tile tile-light reveal">
         <div class="tile-art" id="solutions">
-          <div role="img" aria-label="유진바이오 축종 모자이크: 한우, 낙농, 양돈, 양계, 수산, 반려동물, 2006년부터, 사료첨가제" style="width: 100%; aspect-ratio: 1 / 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, minmax(0, 1fr)); font-family: 'Noto Sans KR', sans-serif; font-weight: 700; letter-spacing: -0.02em; overflow: hidden">
-  <div style="grid-column: 1 / 3; grid-row: 1 / 2; background: #E2505F; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 20.833cqw; height: 20.833cqw; left: -8.333cqw; top: -8.333cqw; border-radius: 50%; background: #EA6B78"></div>
-    <svg viewBox="0 0 200 120" aria-hidden="true" style="position: absolute; width: 27.222cqw; height: auto; right: 1.944cqw; top: 3.611cqw"><path d="M188.0 50.0 C187.0 48.7 184.3 42.3 182.0 42.0 C179.7 41.7 174.3 45.7 174.0 48.0 C173.7 50.3 180.5 54.0 180.0 56.0 C179.5 58.0 174.0 62.7 171.0 60.0 C168.0 57.3 168.8 45.3 162.0 40.0 C155.2 34.7 141.7 29.8 130.0 28.0 C118.3 26.2 102.7 27.8 92.0 29.0 C81.3 30.2 71.7 36.5 66.0 35.0 C60.3 33.5 60.8 19.7 58.0 20.0 C55.2 20.3 53.0 32.5 49.0 37.0 C45.0 41.5 38.2 44.2 34.0 47.0 C29.8 49.8 26.2 50.5 24.0 54.0 C21.8 57.5 19.5 65.0 21.0 68.0 C22.5 71.0 28.8 70.2 33.0 72.0 C37.2 73.8 42.0 76.2 46.0 79.0 C50.0 81.8 54.7 84.5 57.0 89.0 C59.3 93.5 57.8 103.2 60.0 106.0 C62.2 108.8 67.8 108.3 70.0 106.0 C72.2 103.7 67.2 93.7 73.0 92.0 C78.8 90.3 94.2 95.7 105.0 96.0 C115.8 96.3 131.8 92.3 138.0 94.0 C144.2 95.7 139.7 104.0 142.0 106.0 C144.3 108.0 149.8 108.7 152.0 106.0 C154.2 103.3 152.3 95.0 155.0 90.0 C157.7 85.0 165.3 80.7 168.0 76.0 C170.7 71.3 170.5 64.3 171.0 62.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.12" stroke-linecap="round" stroke-linejoin="round"></path><path d="M24 58 L22 66" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.12" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="42" cy="54" r="4.0" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">양돈</span>
-  </div>
-  <div style="grid-column: 3 / 5; grid-row: 1 / 2; background: #9C6B3C; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 25.000cqw; height: 25.000cqw; left: -12.500cqw; bottom: -12.500cqw; border-radius: 50%; background: #AE7E4D"></div>
-    <svg viewBox="0 0 200 140" aria-hidden="true" style="position: absolute; width: 25.833cqw; height: auto; right: 2.500cqw; top: 3.056cqw"><path d="M178.0 104.0 C178.3 99.3 180.7 85.7 180.0 76.0 C179.3 66.3 177.3 52.3 174.0 46.0 C170.7 39.7 167.3 39.0 160.0 38.0 C152.7 37.0 140.0 39.8 130.0 40.0 C120.0 40.2 108.7 39.5 100.0 39.0 C91.3 38.5 84.0 38.0 78.0 37.0 C72.0 36.0 67.3 35.5 64.0 33.0 C60.7 30.5 60.0 22.0 58.0 22.0 C56.0 22.0 55.0 29.7 52.0 33.0 C49.0 36.3 43.8 37.8 40.0 42.0 C36.2 46.2 31.5 53.0 29.0 58.0 C26.5 63.0 24.2 68.3 25.0 72.0 C25.8 75.7 30.0 79.5 34.0 80.0 C38.0 80.5 45.2 74.3 49.0 75.0 C52.8 75.7 55.0 80.2 57.0 84.0 C59.0 87.8 60.0 91.0 61.0 98.0 C62.0 105.0 61.0 121.3 63.0 126.0 C65.0 130.7 71.0 130.2 73.0 126.0 C75.0 121.8 71.3 104.8 75.0 101.0 C78.7 97.2 87.8 102.5 95.0 103.0 C102.2 103.5 113.2 102.3 118.0 104.0 C122.8 105.7 121.3 111.5 124.0 113.0 C126.7 114.5 131.3 114.5 134.0 113.0 C136.7 111.5 137.5 105.7 140.0 104.0 C142.5 102.3 147.2 99.3 149.0 103.0 C150.8 106.7 149.0 122.2 151.0 126.0 C153.0 129.8 158.8 130.7 161.0 126.0 C163.2 121.3 162.2 107.0 164.0 98.0 C165.8 89.0 170.3 80.0 172.0 72.0 C173.7 64.0 173.7 53.7 174.0 50.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><path d="M59 25 C60 15 67 10 75 13" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><path d="M50 34 C44 31 38 33 35 37" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="42" cy="54" r="4.2" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">한우</span>
-  </div>
-  <div style="grid-column: 1 / 2; grid-row: 2 / 4; background: #C9A56A; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 25.000cqw; height: 25.000cqw; left: 0; top: 0; border-radius: 0 0 25.000cqw 0; background: #D4B47F"></div>
-    <svg viewBox="0 0 140 180" aria-hidden="true" style="position: absolute; width: 20.833cqw; height: auto; left: 1.944cqw; top: 6.111cqw"><path d="M58 96 Q76 112 100 100 Q86 88 58 96 Z" fill="rgba(255,255,255,0.32)"></path><path d="M40.0 34.0 C40.3 32.0 40.5 22.7 42.0 22.0 C43.5 21.3 46.8 30.7 49.0 30.0 C51.2 29.3 53.0 18.0 55.0 18.0 C57.0 18.0 59.0 25.7 61.0 30.0 C63.0 34.3 65.3 38.3 67.0 44.0 C68.7 49.7 66.5 58.7 71.0 64.0 C75.5 69.3 86.8 78.0 94.0 76.0 C101.2 74.0 108.3 58.7 114.0 52.0 C119.7 45.3 125.7 33.0 128.0 36.0 C130.3 39.0 130.0 58.7 128.0 70.0 C126.0 81.3 121.3 95.0 116.0 104.0 C110.7 113.0 103.3 119.7 96.0 124.0 C88.7 128.3 79.3 131.0 72.0 130.0 C64.7 129.0 57.0 123.7 52.0 118.0 C47.0 112.3 43.3 103.7 42.0 96.0 C40.7 88.3 44.3 77.7 44.0 72.0 C43.7 66.3 42.0 63.3 40.0 62.0 C38.0 60.7 33.0 65.3 32.0 64.0 C31.0 62.7 35.7 56.5 34.0 54.0 C32.3 51.5 22.0 51.0 22.0 49.0 C22.0 47.0 31.0 44.5 34.0 42.0 C37.0 39.5 39.0 35.3 40.0 34.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M70.0 129.0 C69.8 133.5 70.7 150.2 69.0 156.0 C67.3 161.8 61.5 162.7 60.0 164.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M69 156 L79 164" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M90.0 127.0 C90.2 131.8 92.3 149.8 91.0 156.0 C89.7 162.2 83.5 162.7 82.0 164.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M91 156 L101 164" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="46" cy="44" r="3.6" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 2.500cqw; bottom: 2.500cqw; font-size: 5.000cqw; line-height: 1; color: #33414A; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">양계</span>
-  </div>
-  <div style="grid-column: 2 / 3; grid-row: 2 / 3; background: #8DB33A; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 16.667cqw; height: 16.667cqw; right: -8.333cqw; top: -8.333cqw; border-radius: 50%; background: #A2C455"></div>
-    <svg viewBox="0 0 160 130" aria-hidden="true" style="position: absolute; width: 16.389cqw; height: auto; left: 4.167cqw; top: 3.056cqw"><path d="M152.0 26.0 C151.0 29.0 149.0 39.0 146.0 44.0 C143.0 49.0 141.0 53.7 134.0 56.0 C127.0 58.3 114.3 58.0 104.0 58.0 C93.7 58.0 79.3 57.0 72.0 56.0 C64.7 55.0 62.3 55.3 60.0 52.0 C57.7 48.7 59.7 40.7 58.0 36.0 C56.3 31.3 52.3 24.3 50.0 24.0 C47.7 23.7 47.3 32.0 44.0 34.0 C40.7 36.0 34.5 34.3 30.0 36.0 C25.5 37.7 18.7 41.2 17.0 44.0 C15.3 46.8 17.2 51.2 20.0 53.0 C22.8 54.8 30.0 53.8 34.0 55.0 C38.0 56.2 41.8 55.5 44.0 60.0 C46.2 64.5 46.5 73.7 47.0 82.0 C47.5 90.3 45.5 105.3 47.0 110.0 C48.5 114.7 54.0 114.0 56.0 110.0 C58.0 106.0 51.7 90.0 59.0 86.0 C66.3 82.0 91.8 82.0 100.0 86.0 C108.2 90.0 105.2 106.0 108.0 110.0 C110.8 114.0 114.8 114.3 117.0 110.0 C119.2 105.7 118.8 91.3 121.0 84.0 C123.2 76.7 127.8 70.7 130.0 66.0 C132.2 61.3 133.3 57.7 134.0 56.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="8.14" stroke-linecap="round" stroke-linejoin="round"></path><path d="M50 26 C46 36 48 44 54 48" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="8.14" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="38" cy="42" r="5.3" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 2.222cqw; bottom: 2.222cqw; font-size: 3.611cqw; line-height: 1; color: #33414A; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">반려동물</span>
-  </div>
-  <div style="grid-column: 3 / 5; grid-row: 2 / 3; background: #2E8577; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 50.000cqw; height: 12.500cqw; left: 0; bottom: 0; border-radius: 25.000cqw 25.000cqw 0 0; background: #3A9585"></div>
-    <svg viewBox="0 0 200 140" aria-hidden="true" style="position: absolute; width: 25.833cqw; height: auto; right: 2.500cqw; top: 3.056cqw"><path d="M84 40 Q92 64 112 58 Q120 48 116 39 Z M138 40 Q134 60 150 72 Q164 70 166 50 Q160 40 138 40 Z" fill="rgba(255,255,255,0.32)"></path><path d="M178.0 104.0 C178.3 99.3 180.7 85.7 180.0 76.0 C179.3 66.3 177.3 52.3 174.0 46.0 C170.7 39.7 167.3 39.0 160.0 38.0 C152.7 37.0 140.0 39.8 130.0 40.0 C120.0 40.2 108.7 39.5 100.0 39.0 C91.3 38.5 84.0 38.0 78.0 37.0 C72.0 36.0 67.3 35.5 64.0 33.0 C60.7 30.5 60.0 22.0 58.0 22.0 C56.0 22.0 55.0 29.7 52.0 33.0 C49.0 36.3 43.8 37.8 40.0 42.0 C36.2 46.2 31.5 53.0 29.0 58.0 C26.5 63.0 24.2 68.3 25.0 72.0 C25.8 75.7 30.0 79.5 34.0 80.0 C38.0 80.5 45.2 74.3 49.0 75.0 C52.8 75.7 55.0 80.2 57.0 84.0 C59.0 87.8 60.0 91.0 61.0 98.0 C62.0 105.0 61.0 121.3 63.0 126.0 C65.0 130.7 71.0 130.2 73.0 126.0 C75.0 121.8 71.3 104.8 75.0 101.0 C78.7 97.2 88.5 102.5 95.0 103.0 C101.5 103.5 110.2 101.5 114.0 104.0 C117.8 106.5 116.0 115.0 118.0 118.0 C120.0 121.0 123.3 122.0 126.0 122.0 C128.7 122.0 132.0 121.0 134.0 118.0 C136.0 115.0 135.5 106.5 138.0 104.0 C140.5 101.5 146.8 99.3 149.0 103.0 C151.2 106.7 149.0 122.2 151.0 126.0 C153.0 129.8 158.8 130.7 161.0 126.0 C163.2 121.3 162.2 107.0 164.0 98.0 C165.8 89.0 170.3 80.0 172.0 72.0 C173.7 64.0 173.7 53.7 174.0 50.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><path d="M120 121 L119 128" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><path d="M132 121 L133 128" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="42" cy="54" r="4.2" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">낙농</span>
-  </div>
-  <div style="grid-column: 2 / 3; grid-row: 3 / 4; background: #33414A; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 11.667cqw; height: 11.667cqw; left: 6.111cqw; top: 5.556cqw; border-radius: 50%; border: 1.528cqw solid #6EB92C; box-sizing: border-box"></div>
-    <div style="position: absolute; width: 4.167cqw; height: 4.167cqw; left: 16.389cqw; top: 15.833cqw; border-radius: 50%; background: #6EB92C"></div>
-  </div>
-  <div style="grid-column: 3 / 5; grid-row: 3 / 4; background: #3A8FD6; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 25.000cqw; bottom: -6.250cqw; border-radius: 50%; background: #2F7BBD"></div>
-    <div style="position: absolute; width: 12.500cqw; height: 12.500cqw; left: 37.500cqw; bottom: -6.250cqw; border-radius: 50%; background: #2F7BBD"></div>
-    <svg viewBox="0 0 200 100" aria-hidden="true" style="position: absolute; width: 26.389cqw; height: auto; right: 3.056cqw; top: 3.056cqw"><path d="M22.0 26.0 C25.0 29.3 33.0 40.0 40.0 46.0 C47.0 52.0 54.0 57.7 64.0 62.0 C74.0 66.3 87.3 71.0 100.0 72.0 C112.7 73.0 128.3 70.7 140.0 68.0 C151.7 65.3 163.0 59.3 170.0 56.0 C177.0 52.7 182.0 51.0 182.0 48.0 C182.0 45.0 177.0 41.3 170.0 38.0 C163.0 34.7 151.7 30.0 140.0 28.0 C128.3 26.0 112.7 24.7 100.0 26.0 C87.3 27.3 74.0 31.3 64.0 36.0 C54.0 40.7 47.0 47.7 40.0 54.0 C33.0 60.3 25.0 78.7 22.0 74.0 C19.0 69.3 22.0 34.0 22.0 26.0" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.32" stroke-linecap="round" stroke-linejoin="round"></path><path d="M138 30 Q128 48 138 66" pathLength="1" class="draw" fill="none" stroke="#ffffff" stroke-width="6.32" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="160" cy="44" r="4.1" fill="#ffffff"></circle></svg>
-    <span style="position: absolute; left: 3.333cqw; bottom: 2.778cqw; font-size: 5.556cqw; line-height: 1; color: #ffffff; font-family: 'Noto Sans KR', sans-serif; font-weight: 800; letter-spacing: -0.04em">수산</span>
-  </div>
-  <div style="grid-column: 1 / 3; grid-row: 4 / 5; background: #2F6A45; position: relative; overflow: hidden">
-    <div style="position: absolute; width: 25.000cqw; height: 25.000cqw; right: -12.500cqw; top: 0; border-radius: 50%; background: #3A7D53"></div>
-    <span style="position: absolute; left: 3.333cqw; top: 3.889cqw; font-size: 3.056cqw; line-height: 1; color: #A8D08A">since</span>
-    <span style="position: absolute; left: 3.056cqw; bottom: 2.500cqw; font-size: 10.556cqw; line-height: 1; color: #ffffff; font-weight: 800; letter-spacing: -0.04em">2006</span>
-  </div>
-  <div style="grid-column: 3 / 5; grid-row: 4 / 5; background: #262425; position: relative; overflow: hidden">
-    <div style="position: absolute; inset: 0; background: linear-gradient(135deg, transparent 50%, #3A3738 50%)"></div>
-    <div style="position: absolute; width: 5.556cqw; height: 5.556cqw; right: 4.722cqw; top: 4.167cqw; border-radius: 50%; background: #6EB92C"></div>
-    <span style="position: absolute; left: 3.333cqw; bottom: 3.056cqw; font-size: 4.444cqw; line-height: 1.15; color: #ffffff">feed<br>additives</span>
-  </div>
-</div>
+          <img class="tile-img" src="species_mosaic_ko.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ruminoDesign/eugenebio_test/main/species_mosaic_ko.png'" width="1600" height="1600" loading="lazy" alt="유진바이오 축종: 한우, 낙농, 양돈, 반려동물, 수산, 양계">
         </div>
         <div class="tile-text" id="rnd">
           <span class="tile-kicker">OWN MANUFACTURING</span>
